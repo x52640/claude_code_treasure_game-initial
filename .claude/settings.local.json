@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run:*)",
+      "Bash(pkill -f \"vite\")",
+      "mcp__ide__getDiagnostics",
+      "Bash(npm install:*)",
+      "Bash(curl -s -X POST http://localhost:3001/api/auth/signup -H \"Content-Type: application/json\" -d '{\"\"\"\"username\"\"\"\":\"\"\"\"testuser\"\"\"\",\"\"\"\"password\"\"\"\":\"\"\"\"testpass123\"\"\"\"}')",
+      "Bash(python3 -m json.tool)",
+      "Bash(pkill -f \"tsx watch server/index.ts\")",
+      "Bash(pkill -f vite)",
+      "Bash(pkill -f 'tsx watch')",
+      "Bash(lsof -ti:3000)",
+      "Bash(xargs kill:*)",
+      "Bash(curl -s -X POST http://localhost:3000/api/auth/signup -H \"Content-Type: application/json\" -d '{\"\"\"\"username\"\"\"\":\"\"\"\"player2\"\"\"\",\"\"\"\"password\"\"\"\":\"\"\"\"password123\"\"\"\"}')",
+      "Bash(lsof -ti:3001)",
+      "Bash(kill 30257 30288)",
+      "Bash(vercel --version)",
+      "Bash(vercel whoami:*)",
+      "Bash(vercel --prod --yes)",
+      "Bash(gh auth:*)",
+      "Bash(gh:*)"
+    ]
+  }
+}
